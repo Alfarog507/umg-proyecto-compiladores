@@ -12,7 +12,7 @@ builder.Services.AddCors(options =>
     options.AddPolicy("FrontendPolicy", policy =>
     {
         policy
-            .WithOrigins("https://umg-proyecto-compiladores.vercel.app/")
+            .WithOrigins("https://umg-proyecto-compiladores.vercel.app")
             .AllowAnyHeader()
             .AllowAnyMethod();
     });

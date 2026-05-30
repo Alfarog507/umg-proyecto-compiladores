@@ -1,6 +1,6 @@
 import type { CompileResult } from '../types/compiler'
 
-const API_URL = 'https://umg-proyecto-compiladores.onrender.com'
+const API_URL = 'https://umg-proyecto-compiladores.onrender.com/api/Compiler/compile'
 
 export const compileCode = async (sourceCode: string): Promise<CompileResult> => {
   let response: Response
